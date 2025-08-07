@@ -21,7 +21,7 @@ public class TableController {
 	public ResponseEntity<?> save(@RequestBody Table1 t) {
 		
 //		Table1 t = new Table1();
-		t.setName("ajayBinu");
+//		t.setName("ajayBinu");
 		tableRepo.save(t);
 		return ResponseEntity.ok("table saved");
 		
